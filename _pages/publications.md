@@ -65,14 +65,14 @@ EsoCipher: An Instance of Hybrid Cryptography<br>
 <p><b>Granted Indian patents</b></p>
 <ul>
   <li>System and Method for Controlling Flying Insects. Granted September 2026 (Application 202211013016).</li>
-  <li>Sanitizing Apparatus and Method for Dispensing Sanitizer Solution. Indian Patent No. 530721, granted 2024. Shubhi Sharma, Neel Adwani.</li>
-  <li>An Accident Detection System and Method. Indian Patent No. 518590, granted 2024. Sachi Choudhary, Neel Adwani, Gauraang Sharma, Prashant Shukla.</li>
-  <li>Aerial Healthcare Management Device. Indian Patent No. 502247, granted 2024. Shubhi Sharma, Neel Adwani, Gauraang Sharma.</li>
-  <li>Vehicle Theft Recovery System. Granted 2024 (Application 202011012771). Dr. Amit Verma, Neel Adwani, Dr. TP Singh, Rohit Tanwar, Anupam Singh, Nitin Uniyal.</li>
+  <li>Sanitizing Apparatus and Method for Dispensing Sanitizer Solution. Indian Patent No. 530721, granted 2024.</li>
+  <li>An Accident Detection System and Method. Indian Patent No. 518590, granted 2024.</li>
+  <li>Aerial Healthcare Management Device. Indian Patent No. 502247, granted 2024.</li>
+  <li>Vehicle Theft Recovery System. Granted 2024 (Application 202011012771).</li>
 </ul>
 <p><b>Published applications</b></p>
 <ul>
-  <li>System and Method for Contact Less Disinfection of Public Places. Application 202111039747 A. Sachi Choudhary, Neel Adwani, Prashant Shukla, Rashmi Sharma.</li>
+  <li>System and Method for Contact Less Disinfection of Public Places. Application 202111039747 A.</li>
 </ul>
 
 </div>
