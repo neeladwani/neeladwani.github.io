@@ -9,11 +9,6 @@ nav_order: 1
 <!-- _pages/publications.md -->
 <div class="publications">
 
-<h2 class="year">2027</h2>
-<p>Rituja Bhattacharya, Muhaiminul Islam Akash, <b>Neel Adwani</b>, Lu Lu, Cong Wang<br>
-Binary and Tri-State Finger Actions for Robot Learning Robust In-Hand Manipulation Skills<br>
-<b>Mechatronics, 2027 (accepted).</b></p>
-
 <h2 class="year">2026</h2>
 <p><b>Neel Adwani</b>, Muhaiminul Islam Akash, Saffia Ouali, Ethan Liu, Cong Wang<br>
 PHD-Hand: A Printable Humanoid Dexterous Hand with Linkage-Driven 3-DOA Digits<br>
@@ -29,6 +24,10 @@ Dexterous Robot Hands with Linkage-Driven Three-DOF Fingers<br>
 Tactile Sensing Array for Multi-Phalanx Sensing in Humanoid Hands<br>
 <b>IEEE/RSJ IROS 2026 Touch-to-Action Workshop.</b>
 <a href="https://arxiv.org/abs/2609.30506">[arXiv]</a></p>
+
+<p>Rituja Bhattacharya, Muhaiminul Islam Akash, <b>Neel Adwani</b>, Lu Lu, Cong Wang<br>
+Binary and Tri-State Finger Actions for Robot Learning Robust In-Hand Manipulation Skills<br>
+<b>Mechatronics, 2026.</b></p>
 
 <h2 class="year">2025</h2>
 <p>Rituja Bhattacharya, <b>Neel Adwani</b>, Muhaiminul Islam Akash, Cong Wang<br>
@@ -47,19 +46,11 @@ A Special-Purpose Video Streaming Codec for Internet-Based Remote Driving<br>
 <b>IEEE/ASME International Conference on Advanced Intelligent Mechatronics (AIM), 2024.</b>
 <a href="https://doi.org/10.1109/AIM55361.2024.10637227">[DOI]</a></p>
 
-<p>Sachi Choudhary, Prashant Shukla, <b>Neel Adwani</b>, Gauraang Sharma<br>
-IoT Based Car Accident Detection and Emergency Communication System Using GSM and RF Along with Audiovisual Assistant<br>
-<b>AI Technologies for Information Systems and Management Science, Springer, 2024.</b></p>
 
 <h2 class="year">2021</h2>
 <p>Amar Shukla, <b>Neel Adwani</b>, Tanupriya Choudhury, Bhupesh Dewangan<br>
 Geospatial Analysis for Natural Disaster Estimation through Arduino and NodeMCU Approach<br>
 <b>GeoJournal, 2021.</b> <a href="https://doi.org/10.1007/s10708-021-10496-1">[DOI]</a></p>
-
-<h2 class="year">2020</h2>
-<p><b>Neel Adwani</b><br>
-EsoCipher: An Instance of Hybrid Cryptography<br>
-<b>viXra, December 2020.</b> <a href="https://doi.org/10.13140/RG.2.2.33286.40000">[DOI]</a></p>
 
 <h2 class="year">patents</h2>
 <p><b>Granted Indian patents</b></p>
