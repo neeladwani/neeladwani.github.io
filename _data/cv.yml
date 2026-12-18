@@ -3,86 +3,107 @@
   contents:
     - name: Full Name
       value: Neel Adwani
-    - name: Date of Birth
-      value: 19th January 2001
+    - name: Position
+      value: Ph.D. Candidate | Robotics, Dexterous Manipulation & Teleoperation
+    - name: Location
+      value: Newark, NJ
+    - name: Email
+      value: <a href="mailto:na657@njit.edu">na657@njit.edu</a>
+    - name: LinkedIn
+      value: <a href="https://linkedin.com/in/neeladwani">linkedin.com/in/neeladwani</a>
+
+- title: Research Interests
+  type: list
+  contents:
+    - Humanoid Robots • Dexterous Hand Functions • Tactile Sensing • Robot Learning • Physical AI • Real-time Teleoperation
 
 - title: Education
   type: time_table
   contents:
-    - title: Bachelor of Technology
-      institution: University of Petroleum and Energy Studies, Dehradun, India
-      year: 2019-2023
-
-- title: Experience
-  type: time_table
-  contents:
-    - title: Research Intern
-      institution: Robotics Research Centre, International Institute of Information Technology, Hyderabad
-      year: June - Sept 2022
+    - title: Ph.D. Candidate, Electrical Engineering
+      institution: New Jersey Institute of Technology (NJIT), Newark, NJ
+      year: 2023 - Present
       description:
-        - Implementing a functional robotic arm for visual servoing on an Unmanned Aerial Vehicle.
-        - Developing a framework for safe landing of Unmanned Aerial Vehicles, based on images from depth camera.
-- title: Open Source Projects
-  type: time_table
-  contents:
-    - title: <a href="https://github.com/neeltron/Brain-Controlled-Robotic-Joint">Brain Controlled Robotic Joint</a>
-      year: 2021
-      description: Amputees face physical and emotional challenges in their day-to-day life, and their struggle is immeasurable. To solve this problem, I'm presenting a robotic joint, that can be used as a limb (once combined with prosthetics) and can help them control an artificial arm or leg using their brain. Although the headset contains only a single channel, it can still be a stepping stone to cutting-edge technology.
-    - title: <a href="https://github.com/neeltron/QuickSesh">QuickSesh</a>
-      year: 2021
-      description: An online tool to create or join random study sessions, based on Jitsi Meet. (basically omegle for education)
-    - title: <a href="https://github.com/neeltron/PresentQuick">PresentQuick</a>
-      year: 2021
-      description: PresentQuick is a tool that can convert a long article or research paper into a simple presentation, that makes it easier to understand. It uses NLP to analyze long pieces of content and recollects the most important sentences and breaks them down into slides. This web application can be used either for presenting something to the audience of even to get a simple understanding of a complex topic.
-    - title: <a href="https://github.com/neeltron/Character.io">Character.io</a>
-      year: 2022
-      description: Character.io loads a new set of cartoon characters whenever the page is reloaded. If you don't like that set, just press the space bar and it'll load a new one for you! The algorithm behind character.io uses the power of generative adversarial networks, which are nothing but just two neural networks competing against each other. Where the generator would generate a character set, and the discriminator would evaluate if the character set is good or not. Both of them are trained against each other.
-      
-- title: Honors and Awards
-  type: time_table
-  contents:
-    - year: 2022
-      items: 
-        - First Overall at Hack the Runway by Major League Hacking
-        - Represented the University of Petroleum and Energy Studies at AIAA DBF 2022
-    - year: 2021
-      items:
-        - First Overall at BostonHacks by Boston University, MA
-        - Best Social Impact Hack at SBUHacks by Stony Brook University, NY
-        - Best Re-Think Automotive Hack and Most Creative use of Twilio at PennApps by University of Pennsylvania, PA
-        - Best Hardware Hack at University of California, Irvine, CA
-        - First Overall at Social Entrepreneurship Competition by the American University in Cairo, Egypt
-        - Third Overall at Future Health Hackathon 2071 by the Ministry of Health and Prevention, UAE
-        - Best Web Monetization Hack at BorderHacks by University of Windsor, Canada
-        - Best Hardware Hack at Hack the Earth by Hack the Earth Foundation, Canada
-        - First Overall at Surfs up Hacks by Major League Hacking
-        - First Overall at Hack-ccessible by Major League Hacking
-        - First Overall at Hack at Home II by Major League Hacking
-        - Second Overall at Neighborhood Hacks by Major League Hacking
-        - Third Overall at Bon Voyage Hacks by Major League Hacking
-        - Best Undercover Hack at Agent:Hacker by Major League Hacking
-        - Best Hack for the Wild at WildHacks by Major League Hacking
-        - Most SharkHacks Shark Hack at SharkHacks3 by Major League Hacking
-        - Best Use of Google Cloud at Hacky Birthday MLH by Major League Hacking
-        - Best Hardware Hack at Mental Health Hacks by Major League Hacking
-    - year: 2020
-      items:
-        - Second Overall at HackBMU by BML Munjal University, Gurugram
-        - Best Hack for Natural Disasters at Hackbout by Nitte Meenakshi Institute of Technology, Bengaluru
-    
-# - title: Academic Interests
-#   type: nested_list
-#   contents:
-#     - title: Topic 1.
-#       items: 
-#         - Description 1.
-#         - Description 2.
-#     - title: Topic 2.
-#       items:
-#         - Description 1.
-#         - Description 2.
+        - Helen and John C. Hartmann Department of Electrical and Computer Engineering
+        - "Advisor: Dr. Cong Wang | Controls Automation and Robotics (CAR) Lab"
+        - "Dissertation: Modern Robotic Teleoperation: Networking, Interfacing, and Tooling"
+    - title: B.Tech., Computer Science and Engineering
+      institution: University of Petroleum and Energy Studies (UPES), Dehradun, India
+      year: 2019 - 2023
 
-# - title: Other Interests
-#   type: list
-#   contents:
-#     - <u>Hobbies:</u> Hobby 1, Hobby 2, etc.
+- title: Research Experience
+  type: time_table
+  contents:
+    - title: Doctoral Researcher — Controls Automation and Robotics Lab, NJIT
+      year: 2023 - Present
+      description:
+        - title: "<a href=\"https://phd-hand.github.io\">PHD-Hand: Printable Humanoid Dexterous Hand</a> — linkage-driven 3-DOA digits, tactile sensing, manipulation"
+          contents:
+            - Designed and developed a fully linkage-driven humanoid hand using a flexure hinge and spring-steel drive rods, enabling bidirectional actuation while reducing mechanical complexity and supporting fabrication with a budget 3D printer.
+            - Developed kinematic models and optimized drivetrain geometry; validated dexterity through thumb opposition, the 33-grasp Feix taxonomy, object reorientation, tool use, and in-hand manipulation.
+            - Conducted approximately 200 hours of testing on the same prototype; work accepted to IEEE-RAS Humanoids 2026, MECC.
+            - Developed a low-cost multi-phalanx tactile array using Velostat and conductive tape with multi-directional fingertip sensing; a compliant 3D-printed contact structure reduced post-contact recovery time by 74%.
+        - title: Low-Latency Internet Teleoperation & Human Interfaces
+          contents:
+            - Developed a special-purpose video streaming pipeline for real-time robot teleoperation over consumer Internet, achieving approximately 90 ms glass-to-glass latency.
+            - Built teleoperation interfaces ranging from minimalist gamepad/switch control to a three-thumbstick controller for dexterous hands, supporting scalable human demonstration-data collection for future shared autonomy.
+    - title: Research Intern — Robotics Research Centre, IIIT Hyderabad
+      year: Jun - Sep 2022
+      description:
+        - Prototyped and tested visual-servoing methods for an aerial manipulator and a depth-camera-based framework for safe UAV landing in dynamic environments.
+
+- title: Publications and Patents
+  type: list
+  contents:
+    - 8 papers (Humanoids 2026, MECC 2026, IROS 2026 Touch-to-Action Workshop, Mechatronics 2026, AIM 2025 ×2, AIM 2024, GeoJournal 2021) — see <a href="/publications/">publications and patents</a>.
+    - 5 granted Indian patents and 1 published application (co-inventor).
+
+- title: Teaching Experience
+  type: time_table
+  contents:
+    - title: Instructor / Teaching Assistant — NJIT ECE Department
+      year: 2023 - Present
+      description:
+        - Taught and supported undergraduate electrical/computer engineering laboratory courses, including Analog and Digital Circuits Laboratory and electrical engineering laboratory instruction.
+        - Led laboratory sessions, guided hands-on circuit experiments, evaluated student work, and supported troubleshooting circuits and technical instruction.
+
+- title: Honors and Awards
+  type: list
+  contents:
+    - <b>ECE Ph.D. Student of the Month</b> — New Jersey Institute of Technology — December 2024 and August 2025
+    - <b>Global Top 9 out of 50000 Hackers</b> — Major League Hacking Local Hack Day Global
+    - <b>HackMIT Finalist</b> — Massachusetts Institute of Technology
+    - <b>1st Overall</b> — BostonHacks, Boston University — 2021
+    - <b>1st Overall</b> — Hack the Runway, Major League Hacking — 2022
+    - <b>Best Re-Think Automotive Hack + Most Creative Use of Twilio</b> — PennApps, University of Pennsylvania — 2021
+    - <b>1st Overall</b> — Social Entrepreneurship Competition, American University in Cairo — 2021
+    - <b>3rd Overall</b> — Future Health Hackathon 2071, Ministry of Health and Prevention, UAE — 2021
+    - <b>Best Hardware Hack</b> — VenusHacks, University of California, Irvine — 2021
+    - "Additional hackathon distinctions: 1st Overall at Surf’s Up Hacks, Hack-ccessible, SBUHacks, and Hack at Home II; 2nd Overall at Neighborhood Hacks and HackBMU; 3rd Overall at Bon Voyage Hacks; plus sponsor/category awards at BorderHacks, Hack the Earth, Agent: Hacker, WildHacks, SharkHacks3, Hacky Birthday MLH, Mental Health Hacks, and HackBout."
+
+- title: Invited Talks, Judging and Service
+  type: list
+  contents:
+    - <b>Invited Panelist — “Real-World Robotics,” RoboCONN 2026</b> — Columbia University, New York — Apr. 25, 2026
+    - <b>Mentor & Judge — HackMIT 2025</b> — Massachusetts Institute of Technology
+    - <b>Paper Reviewer</b> — CAAI Transactions on Intelligence Technology; IEEE ICRA 2027; IEEE/ASME AIM 2025 and 2026; IEEE CAI 2026; ICUAS 2024; ICSC 2024; IROS 2026 Touch-to-Action Workshop
+    - <b>Student Coordinator / Advisor — Team Agastya</b> — UPES AIAA Design/Build/Fly team; represented UPES at AIAA DBF 2022
+
+- title: Technical Skills
+  type: map
+  contents:
+    - name: Robotics & Control
+      value: dexterous manipulation, linkage-driven hand design, kinematic modeling, teleoperation, tactile sensing, visual servoing, human-robot interaction
+    - name: Robot Learning & AI
+      value: AI-agent orchestration & software development, reinforcement learning, learning from demonstration, LLM-based agents for robot tool use and task planning, LLM-assisted control synthesis (Claude API)
+    - name: Programming & Simulation
+      value: Python, C/C++, JavaScript, MuJoCo, PyBullet
+    - name: Computer Vision & Networking
+      value: YOLO, MediaPipe hand tracking, RabbitMQ / Amazon MQ, low-latency video streaming
+    - name: Hardware & Fabrication
+      value: CAD / Fusion 360, 3D printing, rapid prototyping, Arduino, Raspberry Pi, NVIDIA Jetson, Pololu Maestro servo control, Velostat tactile sensor fabrication, electromechanical integration
+
+- title: Media Coverage
+  type: list
+  contents:
+    - Featured in Fox News, IEEE Spectrum, DROIDS!, The Primary, Interesting Engineering, Tech Xplore, EurekAlert! and more — see <a href="/press/">press</a>.
